@@ -1,0 +1,1 @@
+{"ts":"2026-11-19T12:10:30Z","session":"265d523e-4274-4bf8-8294-ecd58653ca18","tool_use_id":"toolu_015Q4sAjrbkfgKyTKVfW3dFf","agent_type":"general-purpose","model":"sonnet","desc":"Fix template ref pin source","reason":"multi-file implementation with a decided shape plus verification runs — sonnet default."}

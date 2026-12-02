@@ -4,12 +4,12 @@ agent = []
 lock_version = 1
 declaration_hash_version = 1
 declaration_hash = "sha256:dc1c9b520f94a584f1f8bea2f0df54f1eba06ac199fbdd1df54b1daf38fe6101"
-generated_by = "grim 0.14.3"
-generated_at = "2026-10-11T19:21:50Z"
+generated_by = "grim 0.17.0"
+generated_at = "2026-12-02T17:33:53Z"
 
 [[skill]]
 name = "code-docs-cleanup"
-pinned = "ghcr.io/ocx-sh/lore/code-docs-cleanup@sha256:4b312606567dab8769e98fcf9770072bc425e6f2e9d1b71a3638e9c60bcaed18"
+pinned = "ghcr.io/ocx-sh/lore/code-docs-cleanup:latest@sha256:3951e99376a27f2a4e542f59164e44211f5ad8f299bf62432e254f1f114ad6ba"
 
 [[skill.bundles]]
 repo = "ghcr.io/ocx-sh/lore/code-docs-essentials"
@@ -24,50 +24,74 @@ repo = "ghcr.io/ocx-sh/lore/shell-essentials"
 tag = "latest"
 
 [[skill]]
+name = "code-docs-reference"
+pinned = "ghcr.io/ocx-sh/lore/code-docs-reference:0@sha256:2e8564f0cd61424e2921040f61f40e578fae61cdfac37736d7edcabc436b857a"
+
+[[skill]]
 name = "docs-instrument"
-pinned = "ghcr.io/ocx-sh/lore/docs-instrument@sha256:fb3e1c487517dfacac9761ad95070479faa77a7a089e8fb61219dd813f92213b"
+pinned = "ghcr.io/ocx-sh/lore/docs-instrument:latest@sha256:9ef3f683001dd05f0297b2515bab4231826a1518d62a00f18c47c20a276badcc"
 bundle = "ghcr.io/ocx-sh/lore/docs-essentials"
 bundle_tag = "latest"
 
 [[skill]]
 name = "docs-plan"
-pinned = "ghcr.io/ocx-sh/lore/docs-plan@sha256:09751a25d1535543ac0cae1a52273ec3e1938b9db577b83509de025508757180"
+pinned = "ghcr.io/ocx-sh/lore/docs-plan:latest@sha256:311b5da3a083e04e82a06f83a13983e731eee27512e57ca26d3e1da4c5852b0e"
 bundle = "ghcr.io/ocx-sh/lore/docs-essentials"
 bundle_tag = "latest"
 
 [[skill]]
+name = "docs-quality-reference"
+pinned = "ghcr.io/ocx-sh/lore/docs-quality-reference:0@sha256:a7cf6bd0a284f9c0ee7d36b5a8ba56251cca0f5822b68cce1f47fb9a281658a6"
+
+[[skill]]
 name = "docs-review"
-pinned = "ghcr.io/ocx-sh/lore/docs-review@sha256:e3a08c62f16489d01c00d702fc780c485d85f0cf3f22948e3d07ba09c7e0a3f4"
+pinned = "ghcr.io/ocx-sh/lore/docs-review:latest@sha256:ab38a96db2d2106b657fd0cc91ff3f0ee68fe6e7f737744e92b1e7655a296700"
 bundle = "ghcr.io/ocx-sh/lore/docs-essentials"
 bundle_tag = "latest"
 
 [[skill]]
 name = "installer-script"
-pinned = "ghcr.io/ocx-sh/lore/installer-script@sha256:916d113c1d8abfae9c2809b47a2a6c55cf82b2b26a80c4a16757a9ab14589e72"
+pinned = "ghcr.io/ocx-sh/lore/installer-script:latest@sha256:9a1ec43a79eb11ad4c2f59e716444e63d385db126bb2729c04ec9b1054fe2195"
 bundle = "ghcr.io/ocx-sh/lore/shell-essentials"
 bundle_tag = "latest"
 
 [[skill]]
+name = "powershell-quality-reference"
+pinned = "ghcr.io/ocx-sh/lore/powershell-quality-reference:0@sha256:ccc927f5f375bd3d8ce1dbdd4807f8766031d50ce6b98d94d9e7694794982ac2"
+
+[[skill]]
+name = "python-packaging-reference"
+pinned = "ghcr.io/ocx-sh/lore/python-packaging-reference:0@sha256:41817945902f7d62eeb9618a5aa401f44d8a3669eb6f27ead834332089bfea01"
+
+[[skill]]
+name = "python-quality-reference"
+pinned = "ghcr.io/ocx-sh/lore/python-quality-reference:0@sha256:2aa907f9fa4f424f9e99f6dd321ca32476453e2d3a34ec08cdad7ac17a9be823"
+
+[[skill]]
 name = "shell-diagnose"
-pinned = "ghcr.io/ocx-sh/lore/shell-diagnose@sha256:5c36130dceb8ae2bf8ea331d9b4731a9c4c9da5e0bdf822810945ae84f2d29dd"
+pinned = "ghcr.io/ocx-sh/lore/shell-diagnose:latest@sha256:08238fbb4bf65b2065090e951f3f3d342e1990537ca16a86dd9c4dcf07c23b13"
 bundle = "ghcr.io/ocx-sh/lore/shell-essentials"
 bundle_tag = "latest"
 
 [[skill]]
 name = "shell-integration"
-pinned = "ghcr.io/ocx-sh/lore/shell-integration@sha256:f6955152349af754cf26ddc73a936d0c0e21cb289525eb21b02dd67f028ef994"
+pinned = "ghcr.io/ocx-sh/lore/shell-integration:latest@sha256:f6955152349af754cf26ddc73a936d0c0e21cb289525eb21b02dd67f028ef994"
 bundle = "ghcr.io/ocx-sh/lore/shell-essentials"
 bundle_tag = "latest"
 
 [[skill]]
 name = "shell-port"
-pinned = "ghcr.io/ocx-sh/lore/shell-port@sha256:b05c189ec9d8681729a882ccfc68dbcd8a50c72744f11a89a03cb58ef41c8550"
+pinned = "ghcr.io/ocx-sh/lore/shell-port:latest@sha256:09da7af83d6c4de994c6e23bbddc089b5a6675415d820a2ecb30dc89129ca8ac"
 bundle = "ghcr.io/ocx-sh/lore/shell-essentials"
 bundle_tag = "latest"
 
+[[skill]]
+name = "shell-quality-reference"
+pinned = "ghcr.io/ocx-sh/lore/shell-quality-reference:0@sha256:74a9fa32d403772a98785836ba22ab4e53eceb27f55745fa1b738ed06eac82c1"
+
 [[rule]]
 name = "code-docs"
-pinned = "ghcr.io/ocx-sh/lore/code-docs@sha256:0f0e026af937583e31a597a7d6b98b352ac7fefda15dd2e2c000ec31f857883a"
+pinned = "ghcr.io/ocx-sh/lore/code-docs:latest@sha256:8ff5b00d106dfc077892d78a43beeb4c82438aedd4af4f2834368083c1454f13"
 
 [[rule.bundles]]
 repo = "ghcr.io/ocx-sh/lore/code-docs-essentials"
@@ -81,35 +105,65 @@ tag = "latest"
 repo = "ghcr.io/ocx-sh/lore/shell-essentials"
 tag = "latest"
 
+[[rule.requires]]
+kind = "skill"
+name = "code-docs-reference"
+id = "./code-docs-reference:0"
+
 [[rule]]
 name = "docs-quality"
-pinned = "ghcr.io/ocx-sh/lore/docs-quality@sha256:065355e0be2ce30d340c71b57bb10c5360a954a166023199535cedee56cee96c"
+pinned = "ghcr.io/ocx-sh/lore/docs-quality:latest@sha256:607b47b4f22092611fdc3eddd3f56f4f03bfef9b96ed1727d333db8185b41bfe"
 bundle = "ghcr.io/ocx-sh/lore/docs-essentials"
 bundle_tag = "latest"
 
+[[rule.requires]]
+kind = "skill"
+name = "docs-quality-reference"
+id = "./docs-quality-reference:0"
+
 [[rule]]
 name = "powershell-quality"
-pinned = "ghcr.io/ocx-sh/lore/powershell-quality@sha256:d2b1e694db41e39d56d6f1ccd4b87c9046fac5c026e374f594bde494b2aab917"
+pinned = "ghcr.io/ocx-sh/lore/powershell-quality:latest@sha256:ce415b045e8852c9cfa34953214f3eaadeea4b35340a48eedcadf5b97ca6c333"
 bundle = "ghcr.io/ocx-sh/lore/shell-essentials"
 bundle_tag = "latest"
+
+[[rule.requires]]
+kind = "skill"
+name = "powershell-quality-reference"
+id = "./powershell-quality-reference:0"
 
 [[rule]]
 name = "python-packaging"
-pinned = "ghcr.io/ocx-sh/lore/python-packaging@sha256:b0fee4f821d8a88df6b5c264df043d5be1ab843d550193d9aad3b66040e4e85c"
+pinned = "ghcr.io/ocx-sh/lore/python-packaging:latest@sha256:5991892aa879f4f52d02fad15d25847d4946ba11e10d0cdb23af15447221c66c"
 bundle = "ghcr.io/ocx-sh/lore/python-essentials"
 bundle_tag = "latest"
+
+[[rule.requires]]
+kind = "skill"
+name = "python-packaging-reference"
+id = "./python-packaging-reference:0"
 
 [[rule]]
 name = "python-quality"
-pinned = "ghcr.io/ocx-sh/lore/python-quality@sha256:755c0c3e70ab5f79620feae52522b0cfa97e37bbf126cc1c6d460ea2e2001291"
+pinned = "ghcr.io/ocx-sh/lore/python-quality:latest@sha256:17aa774292bd4e56efb508d9ffddaad917ee8668b7017c65612fee266cea1cf4"
 bundle = "ghcr.io/ocx-sh/lore/python-essentials"
 bundle_tag = "latest"
 
+[[rule.requires]]
+kind = "skill"
+name = "python-quality-reference"
+id = "./python-quality-reference:0"
+
 [[rule]]
 name = "shell-quality"
-pinned = "ghcr.io/ocx-sh/lore/shell-quality@sha256:737adb8dfab155b1569aec93c709fea413c07af612ec0976e1e1d3aada95cef7"
+pinned = "ghcr.io/ocx-sh/lore/shell-quality:latest@sha256:e5b6c5adb298346e3652c345a0c60cb8cf4050acac76694ed1d8771838f5cd7e"
 bundle = "ghcr.io/ocx-sh/lore/shell-essentials"
 bundle_tag = "latest"
+
+[[rule.requires]]
+kind = "skill"
+name = "shell-quality-reference"
+id = "./shell-quality-reference:0"
 
 [[bundle]]
 name = "code-docs-essentials"
