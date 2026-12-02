@@ -1,15 +1,14 @@
 [metadata]
-lock_version = 4
+lock_version = 3
 declaration_hash_version = 1
 declaration_hash = "sha256:49c69cc22c348873985a344bb4759b66bd884be0f604b2c0ffc2a0f696a522f3"
-generated_by = "ocx 0.6.8"
-generated_at = "2026-12-02T17:33:51Z"
+generated_by = "ocx 0.6.5"
+generated_at = "2026-12-02T17:40:47Z"
 
 [[tool]]
 name = "bazelisk"
 group = "build"
 repository = "ocx.sh/bazelbuild/bazelisk"
-declared = "ocx.sh/bazelbuild/bazelisk:1.29.0"
 
 [tool.platforms]
 "darwin/amd64" = "sha256:c920f542fa7663d80fbb2d22e9f8b36f1d62761300db19969a30c17f4d9e7ca0"
@@ -22,7 +21,6 @@ declared = "ocx.sh/bazelbuild/bazelisk:1.29.0"
 name = "task"
 group = "default"
 repository = "ocx.sh/go-task/task"
-declared = "ocx.sh/go-task/task:3.53.1"
 
 [tool.platforms]
 "darwin/amd64" = "sha256:958d2f88bec42ed62b3ab8e0435bffe5cecdfdad43055c3a8e7ec376564c4886"
@@ -36,7 +34,6 @@ declared = "ocx.sh/go-task/task:3.53.1"
 name = "node"
 group = "docs"
 repository = "ocx.sh/nodejs/node"
-declared = "ocx.sh/nodejs/node:24.21.0"
 
 [tool.platforms]
 "darwin/amd64" = "sha256:6eeb00b315b7b6a08327d036d816fd2f7ad753851fae7c796f5b5e2de047c862"
@@ -50,7 +47,6 @@ declared = "ocx.sh/nodejs/node:24.21.0"
 name = "actionlint"
 group = "lint"
 repository = "ocx.sh/actionlint/actionlint"
-declared = "ocx.sh/actionlint/actionlint:1.7.12"
 
 [tool.platforms]
 "darwin/amd64" = "sha256:6f439b6d7556a3824840608eaed7416177ade18d9cfa12eb7c3831caf2f44e3f"
@@ -64,7 +60,6 @@ declared = "ocx.sh/actionlint/actionlint:1.7.12"
 name = "gitleaks"
 group = "lint"
 repository = "ocx.sh/gitleaks/gitleaks"
-declared = "ocx.sh/gitleaks/gitleaks:8.30.1"
 
 [tool.platforms]
 "darwin/amd64" = "sha256:34091f2a708065187d4ecd5173cc0e66aea3c1481df0e5f91e3b32fab9c4adcc"
@@ -77,7 +72,6 @@ declared = "ocx.sh/gitleaks/gitleaks:8.30.1"
 name = "grim"
 group = "lint"
 repository = "ocx.sh/grimoire/cli"
-declared = "ocx.sh/grimoire/cli:0.17.0"
 
 [tool.platforms]
 "darwin/amd64" = "sha256:9be69f48319c8405904b23211c5728ed94f4f81947ef5752b7d04abbdac15ec2"
@@ -91,7 +85,6 @@ declared = "ocx.sh/grimoire/cli:0.17.0"
 name = "prek"
 group = "lint"
 repository = "ocx.sh/prek/prek"
-declared = "ocx.sh/prek/prek:0.5.5"
 
 [tool.platforms]
 "darwin/amd64" = "sha256:bd306a2ea4bef50c4118941ceafc274c460a77441c02081242f816a2882e7c32"
@@ -105,7 +98,6 @@ declared = "ocx.sh/prek/prek:0.5.5"
 name = "uv"
 group = "lint"
 repository = "ocx.sh/astral-sh/uv"
-declared = "ocx.sh/astral-sh/uv:0.13.0"
 
 [tool.platforms]
 "darwin/amd64" = "sha256:3019a84eccc4cd68eda3da6a379ae0b9d4517bce40c17c2a654854c7da84b4cd"
@@ -121,7 +113,6 @@ declared = "ocx.sh/astral-sh/uv:0.13.0"
 name = "git-cliff"
 group = "release"
 repository = "ocx.sh/git-cliff/git-cliff"
-declared = "ocx.sh/git-cliff/git-cliff:2.14.2"
 
 [tool.platforms]
 "darwin/amd64" = "sha256:a00b3362112420302cc991973b09f3bea506f774ebf56395c63701540b0e1ad7"
@@ -135,7 +126,6 @@ declared = "ocx.sh/git-cliff/git-cliff:2.14.2"
 name = "grim"
 group = "test"
 repository = "ocx.sh/grimoire/cli"
-declared = "ocx.sh/grimoire/cli:0.17.0"
 
 [tool.platforms]
 "darwin/amd64" = "sha256:9be69f48319c8405904b23211c5728ed94f4f81947ef5752b7d04abbdac15ec2"
@@ -149,7 +139,6 @@ declared = "ocx.sh/grimoire/cli:0.17.0"
 name = "uv"
 group = "test"
 repository = "ocx.sh/astral-sh/uv"
-declared = "ocx.sh/astral-sh/uv:0.13.0"
 
 [tool.platforms]
 "darwin/amd64" = "sha256:3019a84eccc4cd68eda3da6a379ae0b9d4517bce40c17c2a654854c7da84b4cd"
