@@ -86,7 +86,8 @@ def test_d05_stale_grim_lock_fails_grim_check_and_lint_job():
 
 def planted_creds():
     # Generated per run: a committed fake key trips GitHub push protection.
-    up = string.ascii_uppercase + string.digits
+    # gitleaks matches an AWS key id as AKIA[A-Z2-7]{16}: a key with 0, 1, 8 or 9 goes undetected.
+    up = string.ascii_uppercase + "234567"
     key = "AKIA" + "".join(secrets.choice(up) for _ in range(16))
     sec = "".join(secrets.choice(string.ascii_letters + string.digits + "+/") for _ in range(40))
     return f"AWS_ACCESS_KEY_ID={key}\naws_secret_access_key={sec}\n"
