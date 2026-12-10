@@ -5,7 +5,7 @@ Strongest observed example per convention (not a recommendation). Open the named
 | Convention | Strongest example | Why |
 |---|---|---|
 | ocx.toml + lock + setup-ocx in CI | ocx-website, www-setup | all tools from ocx.toml, no other installer in CI; www-setup adds the `ocx lock --check` gate |
-| ocx.toml groups | www-setup (platform), grimoire-indexer (Node versions) | commented rationale, wired to `ocx run -g` and setup-ocx `groups:` |
+| ocx.toml groups | www-setup (platform), grimoire-indexer (Node versions) | commented rationale, wired to `ocx exec -g` and setup-ocx `groups:` |
 | grim bundles, multi-client | ocx, ocx-website | 3 clients, 8 bundles, lock committed |
 | Git hook | ocx | prek, commit-msg gate, native pre-push, documented in the config |
 | JS package manager (pnpm via ocx) | ocx-website, find_ocx | `pnpm` + `node` from ocx.toml, lockfile, `packageManager` field |
