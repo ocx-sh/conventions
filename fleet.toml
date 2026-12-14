@@ -405,6 +405,17 @@ reason = "GitLab-hosted, outside the GitHub fleet (D-10)"
 
 # ---- iteration 3: mirrors ----
 
+[repos.mirror-aaif-goose]
+repo = "ocx-contrib/mirror-aaif-goose"
+path = "ocx-contrib/mirror-aaif-goose"
+iteration = 3
+adopted = true
+excluded = false
+
+[repos.mirror-aaif-goose.answers]
+repo_name = "mirror-aaif-goose"
+profile = "mirror"
+
 [repos.mirror-actionlint]
 repo = "ocx-contrib/mirror-actionlint"
 path = "ocx-contrib/mirror-actionlint"
@@ -735,6 +746,17 @@ excluded = false
 repo_name = "mirror-dust"
 profile = "mirror"
 
+[repos.mirror-earendil-works]
+repo = "ocx-contrib/mirror-earendil-works"
+path = "ocx-contrib/mirror-earendil-works"
+iteration = 3
+adopted = true
+excluded = false
+
+[repos.mirror-earendil-works.answers]
+repo_name = "mirror-earendil-works"
+profile = "mirror"
+
 [repos.mirror-elvish]
 repo = "ocx-contrib/mirror-elvish"
 path = "ocx-contrib/mirror-elvish"
@@ -812,6 +834,17 @@ excluded = false
 repo_name = "mirror-fzf"
 profile = "mirror"
 
+[repos.mirror-gastownhall]
+repo = "ocx-contrib/mirror-gastownhall"
+path = "ocx-contrib/mirror-gastownhall"
+iteration = 3
+adopted = true
+excluded = false
+
+[repos.mirror-gastownhall.answers]
+repo_name = "mirror-gastownhall"
+profile = "mirror"
+
 [repos.mirror-getsops]
 repo = "ocx-contrib/mirror-getsops"
 path = "ocx-contrib/mirror-getsops"
@@ -832,6 +865,17 @@ excluded = false
 
 [repos.mirror-git-cliff.answers]
 repo_name = "mirror-git-cliff"
+profile = "mirror"
+
+[repos.mirror-git-lfs]
+repo = "ocx-contrib/mirror-git-lfs"
+path = "ocx-contrib/mirror-git-lfs"
+iteration = 3
+adopted = true
+excluded = false
+
+[repos.mirror-git-lfs.answers]
+repo_name = "mirror-git-lfs"
 profile = "mirror"
 
 [repos.mirror-github]
@@ -964,6 +1008,17 @@ excluded = false
 
 [repos.mirror-herdrdev.answers]
 repo_name = "mirror-herdrdev"
+profile = "mirror"
+
+[repos.mirror-hermeticbuild]
+repo = "ocx-contrib/mirror-hermeticbuild"
+path = "ocx-contrib/mirror-hermeticbuild"
+iteration = 3
+adopted = true
+excluded = false
+
+[repos.mirror-hermeticbuild.answers]
+repo_name = "mirror-hermeticbuild"
 profile = "mirror"
 
 [repos.mirror-jdx]
@@ -1109,6 +1164,28 @@ excluded = false
 repo_name = "mirror-lychee"
 profile = "mirror"
 
+[repos.mirror-marp-team]
+repo = "ocx-contrib/mirror-marp-team"
+path = "ocx-contrib/mirror-marp-team"
+iteration = 3
+adopted = true
+excluded = false
+
+[repos.mirror-marp-team.answers]
+repo_name = "mirror-marp-team"
+profile = "mirror"
+
+[repos.mirror-meta]
+repo = "ocx-contrib/mirror-meta"
+path = "ocx-contrib/mirror-meta"
+iteration = 3
+adopted = true
+excluded = false
+
+[repos.mirror-meta.answers]
+repo_name = "mirror-meta"
+profile = "mirror"
+
 [repos.mirror-miniserve]
 repo = "ocx-contrib/mirror-miniserve"
 path = "ocx-contrib/mirror-miniserve"
@@ -1184,6 +1261,17 @@ excluded = false
 
 [repos.mirror-nushell.answers]
 repo_name = "mirror-nushell"
+profile = "mirror"
+
+[repos.mirror-open-telemetry]
+repo = "ocx-contrib/mirror-open-telemetry"
+path = "ocx-contrib/mirror-open-telemetry"
+iteration = 3
+adopted = true
+excluded = false
+
+[repos.mirror-open-telemetry.answers]
+repo_name = "mirror-open-telemetry"
 profile = "mirror"
 
 [repos.mirror-opentofu]
@@ -1417,6 +1505,17 @@ excluded = false
 repo_name = "mirror-sigstore"
 profile = "mirror"
 
+[repos.mirror-starpls]
+repo = "ocx-contrib/mirror-starpls"
+path = "ocx-contrib/mirror-starpls"
+iteration = 3
+adopted = true
+excluded = false
+
+[repos.mirror-starpls.answers]
+repo_name = "mirror-starpls"
+profile = "mirror"
+
 [repos.mirror-starship]
 repo = "ocx-contrib/mirror-starship"
 path = "ocx-contrib/mirror-starship"
@@ -1459,6 +1558,17 @@ excluded = false
 
 [repos.mirror-tailwindlabs.answers]
 repo_name = "mirror-tailwindlabs"
+profile = "mirror"
+
+[repos.mirror-uutils]
+repo = "ocx-contrib/mirror-uutils"
+path = "ocx-contrib/mirror-uutils"
+iteration = 3
+adopted = true
+excluded = false
+
+[repos.mirror-uutils.answers]
+repo_name = "mirror-uutils"
 profile = "mirror"
 
 [repos.mirror-watchexec]
