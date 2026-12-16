@@ -29,7 +29,7 @@ Change `ocx-sh/conventions`, release a tag, then run `task copier:update` (copie
 |---|---|
 | template-owned | `taskfiles/baseline.taskfile.yml`, `.pre-commit-config.yaml`, `cliff.toml`, `renovate.json`, `CLAUDE.md`, `.github/zizmor.yml`, `.github/workflows/{verify-basic,verify-deep,claude,deploy-site}.yml`, `bazel/baseline.bazelrc`, `.gitattributes` in `.claude/{skills,rules}`, `.opencode/{skills,rules}`, `.agents/skills` - each starts with an `ocx-baseline: template-owned file` banner |
 | seeded-once | `taskfile.yml`, `ocx.toml`, `grimoire.toml`, `AGENTS.md`, `.gitleaks.toml`, `.github/renovate-local.json`, `.bazelrc`, `MODULE.bazel` - repo-owned after the first copy |
-| repo-owned | everything else; repo-owned skills and rules live in `agent-config/` as grim path sources, never hand-written into the client dirs (committed grim output, checked by `grim:check`) |
+| repo-owned | everything else; repo-owned skills and rules live in `agentic/` as grim path sources, never hand-written into the client dirs (committed grim output, checked by `grim:check`) |
 
 ## Target state
 
