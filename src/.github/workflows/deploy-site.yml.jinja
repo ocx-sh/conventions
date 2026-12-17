@@ -44,7 +44,7 @@ jobs:
         run: task ci:docs
       - name: Deploy
         id: deploy
-        uses: ocx-sh/website/.github/actions/deploy@37ada9d815fba073a3cb50e31c8b1af6e43258e5 # v0.7.0
+        uses: ocx-sh/website/.github/actions/deploy@e5c0f5f98a3155e0efad5d95a8d9e95bcc07757e # v0.8.0
         with:
           dist: "{{ site.dist }}"
           path: "{{ deploy_path }}"
