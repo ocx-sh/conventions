@@ -51,6 +51,22 @@ languages = ["python", "typescript"]
 deep_os = ["ubuntu-latest", "macos-latest", "windows-latest"]
 theme_bundle = true
 
+[repos.ocx-sdk-java]
+repo = "ocx-sh/ocx-sdk-java"
+path = "ocx-sdk-java"
+iteration = 1
+adopted = true
+excluded = false
+
+[repos.ocx-sdk-java.answers]
+repo_name = "ocx-sdk-java"
+profile = "full"
+bazel = false
+site = { dir = "site", dist = "site/dist", deploy = true, path = "/integrations/java", paths = ["docs/**", "ocx-sdk/src/**", "ocx-gradle-plugin/src/**", "CHANGELOG.md"] }  # Astro base /integrations/java/
+languages = ["jvm"]
+deep_os = ["ubuntu-latest", "macos-latest", "windows-latest"]
+theme_bundle = true
+
 [repos.ocx-website]
 repo = "ocx-sh/website"
 path = "ocx-website"
