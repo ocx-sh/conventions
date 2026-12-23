@@ -83,7 +83,7 @@ jobs:
 
       - name: Setup ocx (ocx, uv for copier, node for Renovate)
         if: steps.gate.outputs.enabled == 'true'
-        uses: ocx-sh/setup-ocx@25fa771f8572572dc64528db89560de68a163a0e # v1.4.0
+        uses: ocx-sh/setup-ocx@808def05c25eb1e127026591d3dedcf104183821 # v1.4.2
         with:
           version: 0.6.6
           groups: default,lint,docs,build
